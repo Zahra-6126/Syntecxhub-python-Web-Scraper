@@ -1,0 +1,94 @@
+2026-03-16 21:08:24,310 - INFO - Started scraping from CNN
+2026-03-16 21:08:25,386 - INFO - Scraped 15 headlines from CNN
+2026-03-16 21:08:49,009 - INFO - Table and keyword field cleared by user
+2026-03-16 21:11:44,299 - INFO - Started scraping from CNN
+2026-03-16 21:11:45,374 - INFO - Scraped 15 headlines from CNN
+2026-03-16 21:11:48,905 - INFO - Table and keyword field cleared by user
+2026-03-16 21:11:50,110 - INFO - Started scraping from CNN
+2026-03-16 21:11:51,209 - INFO - Scraped 15 headlines from CNN
+2026-03-16 21:11:54,095 - INFO - Saved headlines to data/headlines.csv
+2026-03-16 21:12:20,883 - INFO - Started scraping from Dawn
+2026-03-16 21:12:22,479 - INFO - Scraped 15 headlines from Dawn
+2026-03-16 21:12:23,419 - INFO - Saved headlines to data/headlines.csv
+2026-03-16 21:12:25,612 - INFO - Opened article: https://images.dawn.com
+2026-03-16 21:12:37,858 - INFO - Table and keyword field cleared by user
+2026-03-16 21:16:53,834 - INFO - Started scraping from CNN
+2026-03-16 21:16:55,234 - INFO - Scraped 20 headlines from CNN
+2026-03-16 21:17:12,740 - INFO - Started scraping from CNN
+2026-03-16 21:17:14,049 - INFO - Scraped 20 headlines from CNN
+2026-03-16 21:17:28,894 - INFO - Table and filters cleared by user
+2026-03-16 21:17:45,458 - INFO - Started scraping from CNN
+2026-03-16 21:17:46,671 - INFO - Scraped 20 headlines from CNN
+2026-03-16 21:18:01,481 - INFO - Started scraping from CNN
+2026-03-16 21:18:02,722 - INFO - Scraped 20 headlines from CNN
+2026-03-16 21:18:07,700 - INFO - Started scraping from The Guardian
+2026-03-16 21:18:08,890 - INFO - Scraped 20 headlines from The Guardian
+2026-03-16 21:18:15,798 - INFO - Started scraping from Express Tribune
+2026-03-16 21:18:16,520 - INFO - Scraped 20 headlines from Express Tribune
+2026-03-16 21:18:20,203 - INFO - Opened article: https://tribune.com.pk/life-style
+2026-03-16 21:18:27,921 - INFO - Opened article: https://tribune.com.pk/tmagazine
+2026-03-16 21:18:34,256 - INFO - Started scraping from Geo News
+2026-03-16 21:18:35,443 - INFO - Scraped 20 headlines from Geo News
+2026-03-16 21:18:36,127 - INFO - Opened article: https://www.geo.tv/category/geo-fact-check
+2026-03-16 21:19:49,351 - INFO - Started scraping from CNN
+2026-03-16 21:19:50,397 - INFO - Scraped 15 headlines from CNN
+2026-03-16 21:22:31,872 - INFO - Started scraping from CNN
+2026-03-16 21:22:32,958 - INFO - Scraped 15 headlines from CNN
+2026-03-16 21:22:38,214 - INFO - Opened article: https://edition.cnn.com/world/live-news/iran-war-us-israel-trump-03-16-26
+2026-03-16 21:22:59,745 - INFO - Started scraping from Geo News
+2026-03-16 21:23:00,972 - INFO - Scraped 8 headlines from Geo News
+2026-03-16 21:23:02,972 - INFO - Opened article: https://www.geo.tv/liveblog/israeliran-war-live-updates
+2026-03-16 21:23:10,192 - INFO - Table and keyword field cleared by user
+2026-03-16 21:23:11,221 - INFO - Saved headlines to data/headlines.csv
+2026-03-16 21:23:53,874 - INFO - Started scraping from Dawn
+2026-03-16 21:23:55,443 - INFO - Scraped 15 headlines from Dawn
+2026-03-16 21:23:56,914 - INFO - Saved headlines to data/headlines.csv
+2026-03-16 21:23:59,088 - INFO - Opened article: https://www.dawnnews.tv/watch-live
+2026-03-16 21:24:03,746 - INFO - Table and keyword field cleared by user
+2026-03-16 21:26:14,305 - INFO - Started scraping from Al Jazeera
+2026-03-16 21:26:16,207 - INFO - Scraped 15 headlines from Al Jazeera
+2026-03-17 19:52:34,121 - INFO - Started scraping from Geo News
+2026-03-17 19:52:35,586 - INFO - Scraped 15 headlines from Geo News
+2026-03-17 19:52:43,820 - INFO - Started scraping from Geo News
+2026-03-17 19:52:46,146 - INFO - Scraped 1 headlines from Geo News
+2026-03-17 19:52:47,770 - INFO - Opened article: https://www.geo.tv/
+2026-03-17 19:53:04,693 - INFO - Table and keyword field cleared by user
+2026-03-17 19:53:08,880 - INFO - Started scraping from CNN
+2026-03-17 19:53:12,619 - INFO - Scraped 15 headlines from CNN
+2026-03-17 19:53:13,848 - INFO - Opened article: https://edition.cnn.com/entertainment
+2026-03-17 19:53:25,535 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:13:00,513 - INFO - Started scraping from CNN
+2026-03-17 20:13:02,834 - INFO - Scraped 260 headlines from CNN
+2026-03-17 20:13:24,219 - INFO - Started scraping from CNN
+2026-03-17 20:13:26,340 - INFO - Scraped 2 headlines from CNN
+2026-03-17 20:23:39,861 - INFO - Started scraping from CNN
+2026-03-17 20:23:41,938 - WARNING - No headlines found for CNN
+2026-03-17 20:23:44,883 - INFO - Started scraping from CNN
+2026-03-17 20:23:46,981 - INFO - Scraped 2 headlines from CNN
+2026-03-17 20:23:47,749 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:25:12,822 - INFO - Started scraping from ARY News
+2026-03-17 20:25:14,184 - INFO - Scraped 20 headlines from ARY News
+2026-03-17 20:25:15,143 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:26:39,143 - INFO - Started scraping from Al Jazeera
+2026-03-17 20:26:40,908 - INFO - Scraped 1 headlines from Al Jazeera
+2026-03-17 20:26:41,718 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:41:14,986 - INFO - Started scraping from CNN
+2026-03-17 20:41:17,192 - INFO - Scraped 20 headlines from CNN
+2026-03-17 20:41:23,907 - INFO - Started scraping from CNN
+2026-03-17 20:41:26,726 - INFO - Scraped 2 headlines from CNN
+2026-03-17 20:41:29,849 - INFO - Opened article: https://edition.cnn.com/2026/03/17/weather/video/maui-flood-hawaii-vrtc-digvid
+2026-03-17 20:44:30,231 - INFO - Started scraping from CNN
+2026-03-17 20:44:32,989 - INFO - Scraped 20 headlines from CNN
+2026-03-17 20:44:38,398 - INFO - Opened article: https://edition.cnn.com/health
+2026-03-17 20:45:01,913 - INFO - Started scraping from Geo News
+2026-03-17 20:45:03,592 - INFO - Scraped 1 headlines from Geo News
+2026-03-17 20:45:06,779 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:45:08,541 - INFO - Table and keyword field cleared by user
+2026-03-17 20:45:09,813 - INFO - Table and keyword field cleared by user
+2026-03-17 20:46:48,461 - INFO - Started scraping from Geo News
+2026-03-17 20:46:49,895 - INFO - Scraped 20 headlines from Geo News
+2026-03-17 20:46:54,649 - INFO - Opened article: https://www.geo.tv/
+2026-03-17 20:47:05,166 - INFO - Saved headlines to data/headlines.csv
+2026-03-17 20:47:11,042 - INFO - Started scraping from Geo News
+2026-03-17 20:47:13,693 - INFO - Scraped 1 headlines from Geo News
+2026-03-17 20:47:15,125 - INFO - Table and keyword field cleared by user
